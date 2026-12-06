@@ -245,7 +245,13 @@ Product categories do not necessarily contribute equally to order value. Underst
 
 **Conclusion:**
 
-The p
+The p-value (4.4163 × 10⁻¹⁸⁰) is significantly lower than the significance level of 0.05. Therefore, we reject the null hypothesis (H₀).
+
+There is a statistically significant association between payment methods and order status. This indicates that payment method and order status are not independent of each other.
+
+Business Insight:
+
+Payment methods are significantly associated with order outcomes. The company should further investigate which payment methods have higher cancellation rates and identify potential payment-related issues to improve order completion rates and customer experience.
 
 ## 8. Project Structure
 
